@@ -1,16 +1,18 @@
 # tic_tac_toe_task_app
 
-A new Flutter project.
+A Flutter application that game using a clean UI and modern Flutter architecture.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+Before running this project, make sure the following are installed on your system:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 1️⃣ Flutter SDK
+- Flutter **3.32.0 (stable)**
+- Dart **3.8.0**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Check installation:
+```bash
+flutter --version
+
